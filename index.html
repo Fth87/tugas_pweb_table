@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tugas HTML Tabel</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-50 py-8 px-4 sm:px-6 lg:px-8">
+    <div class="h-full max-w-6xl mx-auto">
+      <!-- Section 1: Tabel Produk -->
+      <div class="mb-12">
+        <h1 class="text-3xl font-bold text-gray-900 mb-6">1. Daftar Produk</h1>
+        <div class="overflow-x-auto shadow-lg rounded-lg">
+          <table class="w-full">
+            <thead>
+              <tr class="bg-gradient-to-r from-blue-600 to-blue-700 text-white ">
+                <th rowspan="2" class="text-center font-semibold">Produk</th>
+                <th colspan="3" class="py-4 text-center font-semibold">Informasi</th>
+              </tr>
+              <tr class="bg-gradient-to-r from-blue-500 to-blue-600 text-white">
+                <th class="px-6 py-4 text-left font-semibold">Harga</th>
+                <th class="px-6 py-4 text-center font-semibold">Stok</th>
+                <th class="px-6 py-4 text-left font-semibold">Kategori</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200">
+              <tr class="bg-white hover:bg-gray-100 transition-colors duration-200">
+                <td class="text-center py-4 font-medium text-gray-900">Laptop Dell</td>
+                <td class="text-center py-4 text-gray-700">Rp 8.500.000</td>
+                <td class="text-center py-4 text-center"><span class="inline-flex items-center px-3 py-2 rounded-full text-sm font-medium bg-green-100 text-green-800">5</span></td>
+                <td class="text-center py-4 text-gray-700">Elektronik</td>
+              </tr>
+              <tr class="bg-gray-50 hover:bg-gray-100 transition-colors duration-200">
+                <td class="text-center py-4 font-medium text-gray-900">Mouse Logitech</td>
+                <td class="text-center py-4 text-gray-700">Rp 350.000</td>
+                <td class="text-center py-4 text-center"><span class="inline-flex items-center px-3 py-2 rounded-full text-sm font-medium bg-green-100 text-green-800">15</span></td>
+                <td class="text-center py-4 text-gray-700">Aksesoris</td>
+              </tr>
+              <tr class="bg-white hover:bg-gray-100 transition-colors duration-200">
+                <td class="text-center py-4 font-medium text-gray-900">Keyboard Mekanik</td>
+                <td class="text-center py-4 text-gray-700">Rp 1.200.000</td>
+                <td class="text-center py-4 text-center"><span class="inline-flex items-center px-3 py-2 rounded-full text-sm font-medium bg-green-100 text-green-800">8</span></td>
+                <td class="text-center py-4 text-gray-700">Aksesoris</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Section 2: Form Login -->
+      <div>
+        <h1 class="text-3xl font-bold text-gray-900 mb-6">2. Form Login</h1>
+        <div class="max-w-md mx-auto bg-white rounded-lg shadow-lg p-8">
+          <form class="space-y-6">
+            <h2 class="text-2xl font-bold text-gray-900 text-center mb-8">Login</h2>
+
+            <!-- Username Field -->
+            <div class="space-y-2">
+              <label for="username" class="block text-sm font-semibold text-gray-700">Username</label>
+              <input type="text" id="username" class="w-full px-4 py-2 border-2 border-gray-300 rounded-lg focus:outline-none focus:border-blue-500 transition-colors duration-200 text-gray-900" placeholder="Masukkan username" />
+            </div>
+
+            <!-- Password Field -->
+            <div class="space-y-2">
+              <label for="password" class="block text-sm font-semibold text-gray-700">Password</label>
+              <input
+                type="password"
+                class="w-full px-4 py-2 border-2 border-gray-300 rounded-lg focus:outline-none focus:border-blue-500 transition-colors duration-200 text-gray-900"
+                placeholder="Masukkan password"
+              />
+            </div>
+
+            <!-- Remember Me Checkbox -->
+            <div class="flex items-center space-x-3">
+              <input type="checkbox" id="remember" class="w-5 h-5 text-blue-600 border-gray-300 rounded focus:ring-blue-500 cursor-pointer" />
+              <label for="remember" class="text-sm font-medium text-gray-700 cursor-pointer">Remember me</label>
+            </div>
+
+            <!-- Login Button -->
+            <button
+              type="button"
+              class="w-full bg-gradient-to-r from-blue-600 to-blue-700 text-white font-semibold py-3 px-4 rounded-lg hover:from-blue-700 hover:to-blue-800 transition-all duration-200 transform hover:scale-105 active:scale-95 shadow-md"
+            >
+              Login
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
